@@ -1,0 +1,1 @@
+"""LeLamp voice command module."""
